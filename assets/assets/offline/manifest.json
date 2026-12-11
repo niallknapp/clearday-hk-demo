@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "layerId": "td-road-network-v2-centerlines",
+  "kind": "offline road centerline display layer",
+  "encoding": "Google encoded polyline, precision 5, gzip JSON",
+  "simplificationMeters": 1.0,
+  "coordinatePrecision": "1e-5 degree; display geometry only",
+  "sourceId": "td-road-network-v2",
+  "sourceUrl": "https://data.gov.hk/en-data/dataset/hk-td-tis_15-road-network-v2",
+  "downloadUrl": "https://static.data.gov.hk/td/road-network-v2/RdNet_IRNP.gdb.zip",
+  "termsUrl": "https://data.gov.hk/en/terms-and-conditions",
+  "attribution": "Source: Transport Department, Hong Kong SAR Government, via DATA.GOV.HK",
+  "providerLastModified": "2026-12-05T21:25:35Z",
+  "sourceRetrievedAt": "2026-12-10T04:55:42Z",
+  "sourceSha256": "44638a059f60702d39059a1b0445285e32a7b73aba561a42306513e00ba1e7a6",
+  "sourceCrs": "EPSG:2326",
+  "outputCrs": "EPSG:4326",
+  "features": 36632,
+  "encodedVertices": 152980,
+  "boundsWgs84": [
+    113.8502144,
+    22.2044399,
+    114.3716571,
+    22.5586193
+  ],
+  "contentPath": "road-centerlines.polyline.json.gz",
+  "contentBytes": 1318925,
+  "contentSha256": "a6e205617d555b16a4756120da78c0ccbf2eb1112af7f758286622c8e2d0c3ee",
+  "limitations": [
+    "One-metre simplification and 1e-5-degree encoding are for display only.",
+    "Road centerlines only; no building, place-label, terrain or aerial basemap.",
+    "No validated turn-by-turn routing, turn-restriction evaluation, fares or travel-time costs.",
+    "Road geometry may be stale between the provider's monthly updates."
+  ]
+}

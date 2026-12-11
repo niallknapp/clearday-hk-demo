@@ -1,0 +1,9 @@
+Road Network (2nd Generation)
+
+Source: Transport Department, Hong Kong SAR Government, via DATA.GOV.HK
+Dataset: https://data.gov.hk/en-data/dataset/hk-td-tis_15-road-network-v2
+Terms: https://data.gov.hk/en/terms-and-conditions
+
+DATA.GOV.HK terms permit downloading, distributing, reproducing and printing data for commercial and non-commercial purposes subject to the current terms. The terms require clear source identification, acknowledgement of Government and relevant organisations' intellectual-property ownership, and proper attribution to the Government, the relevant organisations and DATA.GOV.HK. Data is supplied as-is and may change without notice. Check the linked terms before further redistribution.
+
+This archive is a source dataset only. ClearDay HK has not converted it into validated turn-by-turn instructions or an offline routing graph.
