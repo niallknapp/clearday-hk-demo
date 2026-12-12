@@ -1,7 +1,7 @@
 # ClearDay HK demo
 
-[Open the ClearDay HK Web demo](https://niallknapp.github.io/clearday-hk-demo/)
+[Open ClearDay HK](https://niallknapp.github.io/clearday-hk-demo/)
 
-This repository contains the compiled Flutter Web demonstration and attribution. Trip and saved place data stay in the user's browser. Activity results are supplied by the ClearDay HK API using the official LCSD Cultural Programmes feed. The preview API may be temporarily unavailable.
+Compiled Flutter Web demonstration. Trips and saved places stay in the browser. The Activities page reads a dated snapshot assembled from the Hong Kong Leisure and Cultural Services Department's Cultural Programmes open data. Confirm individual sessions with the organiser.
 
 See [data and software attribution](attribution/LICENCES.md).
