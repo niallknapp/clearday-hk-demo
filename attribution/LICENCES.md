@@ -4,6 +4,7 @@ The package preserves the user's original prototype and includes third-party not
 
 | Asset or dependency | Licence/source treatment | Included notice or implementation rule |
 |---|---|---|
+| Direct-transit index | Hong Kong SAR Government, Transport Department, [DATA.GOV.HK headway GTFS](https://static.data.gov.hk/td/pt-headway-en/gtfs.zip), retrieved 2026-12-09. Rights retained by Government and respective providers. | Derived nearby stop pairs and service calendars only. Not official journey advice. See backend/data/transit/manifest.json and tool/build_demo_transit.py. |
 | Original HTML, branding and original attraction seed | User-supplied work; project ownership/licensing is not newly assigned by this task. Original source remains unchanged. | `original/ClearDay-HK-original.html`, hash in original audit. |
 | Original 13 illustrated poster motifs | Reused from the supplied THEME/art function with exact source geometry and palette; no replacement illustration rights are asserted. | `flutter_app/assets/art/provenance.md`, SVG sources, PNG conversions and `tool/extract_original_art.py`. |
 | Flutter SDK/framework and engine components | Flutter BSD-style notice and applicable engine notices. SDK itself is not packaged. | `licences/vendor/` Flutter notice; generated app notices remain in compiled assets. |

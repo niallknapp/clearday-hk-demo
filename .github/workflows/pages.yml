@@ -29,7 +29,7 @@ jobs:
           python -m pip install 'defusedxml==0.7.1' 'certifi==2026.11.20'
           mkdir -p "$RUNNER_TEMP/site"
           cp -R assets attribution canvaskit icons "$RUNNER_TEMP/site/"
-          cp .nojekyll *.html *.js *.json "$RUNNER_TEMP/site/"
+          cp .nojekyll favicon.png flutter.js.map *.html *.js *.json "$RUNNER_TEMP/site/"
           export SSL_CERT_FILE="$(python -m certifi)"
           PYTHONPATH=.github/demo-data python .github/demo-data/refresh_pages_events.py "$RUNNER_TEMP/site/lcsd-events.json"
       - uses: actions/upload-pages-artifact@v4
