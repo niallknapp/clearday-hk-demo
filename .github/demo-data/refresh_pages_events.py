@@ -51,7 +51,7 @@ def snapshot():
     if not events:
         raise ValueError("Official programme and date data had no overlapping records")
     # Keep only fields consumed by the demo. This also avoids republishing descriptions.
-    fields = {"id", "title", "titleZh", "startDate", "endDate", "venue", "sourceUrl", "source",
+    fields = {"sourceId", "confidence", "providerId", "linkStatus", "id", "title", "titleZh", "startDate", "endDate", "venue", "sourceUrl", "source",
               "status", "startMinute", "duration", "lat", "lng", "category", "dates", "sessions"}
     items = [{key: value for key, value in event.items() if key in fields} for event in events]
     return {"schemaVersion": "1.0", "start": start.isoformat(), "end": end.isoformat(),

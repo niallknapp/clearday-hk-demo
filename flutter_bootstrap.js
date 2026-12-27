@@ -51,8 +51,17 @@ window.prepareClearDayOffline = async function () {
   const response = await fetch(new URL('offline-manifest.json', root), {cache: 'no-store'});
   if (!response.ok) throw new Error('Application shell manifest is unavailable.');
   const manifest = await response.json();
+  let failure = '';
+  const onError = event => {
+    if (event.data?.type === 'clearday-install-error' && event.data.version === manifest.version) failure = event.data.path;
+  };
+  navigator.serviceWorker.addEventListener('message', onError);
+  try {
   const registration = await navigator.serviceWorker.register(new URL('clearday-shell-sw.js', root), {scope: root.pathname, updateViaCache: 'none'});
-  await registration.update();
+  const name = manifest.cachePrefix + manifest.version;
+  if (!registration.installing && !registration.waiting && registration.active && !await caches.has(name)) {
+    await registration.update();
+  }
   const worker = registration.installing || registration.waiting || registration.active;
   if (!worker) throw new Error('Offline installation did not start.');
   if (worker.state !== 'activated') {
@@ -66,16 +75,19 @@ window.prepareClearDayOffline = async function () {
         clearTimeout(timeout);
         worker.removeEventListener('statechange', check);
         if (worker.state === 'activated') resolve();
-        else reject(new Error('Offline installation failed.'));
+        else reject(new Error('Offline installation failed. ' + failure));
       }
       worker.addEventListener('statechange', check);
       check();
     });
   }
-  const cache = await caches.open(`${manifest.cachePrefix}${manifest.version}`);
+  if (!await caches.has(name)) throw new Error('Build unavailable. Retry after the update finishes.');
+  const cache = await caches.open(name);
+  if ((await cache.keys()).length !== manifest.fileCount+1) throw new Error('Offline cache incomplete.');
   if (!(await cache.match(root)) || !(await cache.match(new URL('main.dart.js', root)))) {
     throw new Error('The requested application build could not be prepared.');
   }
   return `Application shell prepared: ${(manifest.bytes / 1048576).toFixed(1)} MiB. No map tiles or new live data included.`;
+  } finally { navigator.serviceWorker.removeEventListener('message', onError); }
 };
 _flutter.loader.load({config: {canvasKitBaseUrl: new URL('canvaskit/', document.baseURI).href}});

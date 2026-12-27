@@ -191,6 +191,11 @@ def assemble_events(events, dates, venues, start, end, today, retrieved_at):
             "providerUpdatedAt": data.get("submitdate") or None,
             "warnings": ["Dates are provider-published; admission and ticket availability are not verified."] + (["Cancellation wording appears in title or remarks; confirm with the organiser. It is not treated as a confirmed cancellation."] if review_required else [])})
         item = result[-1]
+        # Keep programme and occurrence data even when its outbound link is unusable.
+        original_url = data.get("urle") or data.get("urlc")
+        if not item["url"] or not item["url"].lower().startswith("https://"):
+            item["linkStatus"] = "unsafe" if original_url else "missing"
+            item["url"] = None
         known_times = {session["startTime"] for session in sessions}
         only_time = next(iter(known_times)) if len(known_times) == 1 else None
         item.update({"title": item["en"] or item["zh"], "titleZh": item["zh"],
