@@ -1,0 +1,1193 @@
+{
+  "source": "Wikimedia Commons",
+  "retrieved": "2027-01-01",
+  "note": "Original thumbnails, displayed with crop-to-fit. Each photograph retains its indicated licence.",
+  "venues": {
+    "Hong Kong Space Museum": "space",
+    "Hong Kong Heritage Museum": "heritagemuseum",
+    "East Kowloon Cultural Centre": "venue_0",
+    "Hong Kong Central Library": "venue_2",
+    "Hong Kong City Hall": "venue_3",
+    "Hong Kong Coliseum": "venue_4",
+    "Hong Kong Cultural Centre": "venue_5",
+    "Hong Kong Velodrome": "venue_9",
+    "Ko Shan Theatre": "venue_11",
+    "Sai Wan Ho Civic Centre": "venue_15",
+    "Sha Tin Town Hall": "venue_16",
+    "Sheung Wan Civic Centre": "venue_17",
+    "Tsuen Wan Town Hall": "venue_21",
+    "Yau Ma Tei Theatre": "venue_23",
+    "Hong Kong Film Archive": "venue_6",
+    "K11 Art House": "venue_10",
+    "Ngau Chi Wan Civic Centre": "venue_12",
+    "North District Town Hall": "venue_13",
+    "Queen Elizabeth Stadium": "venue_14",
+    "Tai Po Civic Centre": "venue_19",
+    "Tiu Keng Leng Sports Centre": "venue_20",
+    "Tuen Mun Town Hall": "venue_22",
+    "Yuen Long Theatre": "venue_24"
+  },
+  "photos": {
+    "peak": {
+      "title": "Hong Kong's Skyline.jpg",
+      "author": "Wopif9ei",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong%27s_Skyline.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Hong_Kong%27s_Skyline.jpg/500px-Hong_Kong%27s_Skyline.jpg",
+      "sha256": "8466cb6da4957532a10ab0bccf8e14cbca9e932654f8ff1438b101715c008cb0"
+    },
+    "manmo": {
+      "title": "Man Mo Temple, 1847-62, Sheung Wan, Hong Kong (17) (32748033042).jpg",
+      "author": "Richard Mortel from Riyadh, Saudi Arabia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Man_Mo_Temple,_1847-62,_Sheung_Wan,_Hong_Kong_(17)_(32748033042).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg/500px-Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg",
+      "sha256": "84d69926f076e6595c71bd0c4cf4d150a8fa774d9beca5692052b0d98bfa0a3f"
+    },
+    "pmq": {
+      "title": "PMQ Overview 201510.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:PMQ_Overview_201510.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/PMQ_Overview_201510.jpg/500px-PMQ_Overview_201510.jpg",
+      "sha256": "f2f1d909861e5b79ac9d19ede4e1b50c09eaeb7157e9027336a2928d851f73e9"
+    },
+    "taikwun": {
+      "title": "Tai Kwun Parade Ground 201806.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tai_Kwun_Parade_Ground_201806.jpg/500px-Tai_Kwun_Parade_Ground_201806.jpg",
+      "sha256": "385fdf918d0e6651b4dccb0f873c60490bb83e90b918e468f1dfa6c846f9951b"
+    },
+    "ifc": {
+      "title": "IFC, Hong Kong Island (2796343561)(cropped).jpg",
+      "author": "Peter Dowley from Dubai, United Arab Emirates",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:IFC,_Hong_Kong_Island_(2796343561)(cropped).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/IFC%2C_Hong_Kong_Island_%282796343561%29%28cropped%29.jpg/500px-IFC%2C_Hong_Kong_Island_%282796343561%29%28cropped%29.jpg",
+      "sha256": "c2f960e6627a299e1a5707b355faa391a064d003bc98092715eb4954762f4c14"
+    },
+    "maritime": {
+      "title": "Hong Kong Maritime Museum 2014-2.jpg",
+      "author": "KTo288",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Maritime_Museum_2014-2.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Hong_Kong_Maritime_Museum_2014-2.jpg/500px-Hong_Kong_Maritime_Museum_2014-2.jpg",
+      "sha256": "502e65d4a33c60e06306abaa4675c630afd6b52a52ddb2a0f52de8cfe4220aa7"
+    },
+    "cityplaza": {
+      "title": "Cityplaza Phase 1 Atrium 201401.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cityplaza_Phase_1_Atrium_201401.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cityplaza_Phase_1_Atrium_201401.jpg/500px-Cityplaza_Phase_1_Atrium_201401.jpg",
+      "sha256": "f85bc90dd7bf46f3e0fc52464393e688c716ab054eb20e23431d5f2cf1006121"
+    },
+    "starferry": {
+      "title": "Day Star 20110730 1813.jpg",
+      "author": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Day_Star_20110730_1813.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Day_Star_20110730_1813.jpg/500px-Day_Star_20110730_1813.jpg",
+      "sha256": "f4fb3909c4f530d09d615717b985ef630a03b383d1bac585e4f60f30ee7854c9"
+    },
+    "history": {
+      "title": "Hong Kong Museum of History 4881-Hong-Kong (27055635816).jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Museum_of_History_4881-Hong-Kong_(27055635816).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hong_Kong_Museum_of_History_4881-Hong-Kong_%2827055635816%29.jpg/500px-Hong_Kong_Museum_of_History_4881-Hong-Kong_%2827055635816%29.jpg",
+      "sha256": "11a50cc5ce625de220790fe77af0a56cf8a2b4dca2cb01ef1326c476a7d0114e"
+    },
+    "science": {
+      "title": "HKScienceMuseumview.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HKScienceMuseumview.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/HKScienceMuseumview.jpg/500px-HKScienceMuseumview.jpg",
+      "sha256": "31345922908439b52e4865babd7bea4a799c9ef5e5de0f8d66aeebcdfd45cbd6"
+    },
+    "palace": {
+      "title": "Hong Kong Palace Museum 2022.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hong_Kong_Palace_Museum_2022.jpg/500px-Hong_Kong_Palace_Museum_2022.jpg",
+      "sha256": "b05d85bd110819346f37122983f493b20b36b52d5f8f21656f67f4026fedef91"
+    },
+    "mplus": {
+      "title": "WKCD M+, 2021.11.jpg",
+      "author": "Lord Jaraxxus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:WKCD_M%2B,_2021.11.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/WKCD_M%2B%2C_2021.11.jpg/500px-WKCD_M%2B%2C_2021.11.jpg",
+      "sha256": "54b5b84d13fee2e125d8033c28425ee491e8bcd355ffee1271fa360cfd04b96b"
+    },
+    "harbourcity": {
+      "title": "Harbour City Overview 2011.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Harbour_City_Overview_2011.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Harbour_City_Overview_2011.jpg/500px-Harbour_City_Overview_2011.jpg",
+      "sha256": "931c27bfdd3dad3b69e4f7fc2da993334fcba1eb4f8e5dea01b0311d0eca1bb4"
+    },
+    "temple": {
+      "title": "Temple Street Night Market viewed from above November 2016.jpg",
+      "author": "Nick-D",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_Street_Night_Market_viewed_from_above_November_2016.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Temple_Street_Night_Market_viewed_from_above_November_2016.jpg/500px-Temple_Street_Night_Market_viewed_from_above_November_2016.jpg",
+      "sha256": "ff47adabd02bbc7955d4df7ec613ceb059e86ecbeb5fff20c740d168b8360771"
+    },
+    "chilin": {
+      "title": "Nan Lian Garden Overview 201807.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nan_Lian_Garden_Overview_201807.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nan_Lian_Garden_Overview_201807.jpg/500px-Nan_Lian_Garden_Overview_201807.jpg",
+      "sha256": "1365b0079ac06594449fe5c93a989a5895414207af501a407f5a52e7672c768f"
+    },
+    "ngong": {
+      "title": "Tian Tan Buddha 2023081302.jpg",
+      "author": "Huangdan2060",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tian_Tan_Buddha_2023081302.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/500px-Tian_Tan_Buddha_2023081302.jpg",
+      "sha256": "02db72dd0a5e9813fba536477d9a107f358bb6803160d1fdb8dde7cfaffa1a27"
+    },
+    "taio": {
+      "title": "1 tai o hong kong 2013.jpg",
+      "author": "chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:1_tai_o_hong_kong_2013.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/500px-1_tai_o_hong_kong_2013.jpg",
+      "sha256": "071e5cba168d05dd8977154e4c322164e0faf92df8ba735a0c5e637d615d2d9f"
+    },
+    "dragon": {
+      "title": "Dragons-Back-Northwards.jpg",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dragons-Back-Northwards.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dragons-Back-Northwards.jpg/500px-Dragons-Back-Northwards.jpg",
+      "sha256": "ad74195d248e2bd9d69bddba1b0e3b9a512f7b7367210d050313c5a1820720cc"
+    },
+    "bigwave": {
+      "title": "Big Wave Bay, Hong Kong Island 1.jpg",
+      "author": "Minghong",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Big_Wave_Bay,_Hong_Kong_Island_1.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Big_Wave_Bay%2C_Hong_Kong_Island_1.jpg/500px-Big_Wave_Bay%2C_Hong_Kong_Island_1.jpg",
+      "sha256": "cf5c1fcfa3c86644fb4d8912c5a8e36d34820926846aebd15f388e08e7cee9bd"
+    },
+    "repulse": {
+      "title": "View of Repulse Bay from Sir Cecil's Ride.jpg",
+      "author": "Shanghai88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Repulse_Bay_from_Sir_Cecil%27s_Ride.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/View_of_Repulse_Bay_from_Sir_Cecil%27s_Ride.jpg/500px-View_of_Repulse_Bay_from_Sir_Cecil%27s_Ride.jpg",
+      "sha256": "7055c45dd046368368f1e73d0d0c91770e8adf6e8f02eaa05d4f024ad9d37ee0"
+    },
+    "stanley": {
+      "title": "Stanley Market View1 201007.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Stanley_Market_View1_201007.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Stanley_Market_View1_201007.jpg/500px-Stanley_Market_View1_201007.jpg",
+      "sha256": "573ed8ac8c104c48fbb4f7e0ff89db7cce367c82b49e1c5dddc480ec59917cd8"
+    },
+    "lamma": {
+      "title": "1 lamma island panorama 2011.jpg",
+      "author": "chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:1_lamma_island_panorama_2011.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1_lamma_island_panorama_2011.jpg/500px-1_lamma_island_panorama_2011.jpg",
+      "sha256": "e77a6c9858f560458a7dcb9d23e0744bf260fa625b14ac658bb414dda5fe4f8b"
+    },
+    "tussauds": {
+      "title": "The Peak Tower 201108.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Peak_Tower_201108.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_Peak_Tower_201108.jpg/500px-The_Peak_Tower_201108.jpg",
+      "sha256": "e517e95f12f04dac2e6697a11bb3d6546cf41e5742efbe5bbf6ed821738f3235"
+    },
+    "k11": {
+      "title": "Victoria Dockside 202007.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Victoria_Dockside_202007.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Victoria_Dockside_202007.jpg/500px-Victoria_Dockside_202007.jpg",
+      "sha256": "b5e9997216e781d224bc406a97fde94cab7acba384b1a743d009518c29d17ccd"
+    },
+    "wongtaisin": {
+      "title": "HK WongTaiSinTemple.JPG",
+      "author": "Chong Fat",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_WongTaiSinTemple.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/500px-HK_WongTaiSinTemple.JPG",
+      "sha256": "8a8972fa912dba6d21448fb64ed194924dfdbd4d0f5444da1c6a290a570f9de0"
+    },
+    "hkpark": {
+      "title": "Hong Kong Park Overview 2009.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Park_Overview_2009.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hong_Kong_Park_Overview_2009.jpg/500px-Hong_Kong_Park_Overview_2009.jpg",
+      "sha256": "ac55f76b1ce2295a3d0e9983f7d48c061437751b179b9a393edcd22aa4e98d4a"
+    },
+    "botanical": {
+      "title": "Hong Kong Zoological and Botanical Gardens Main Gate.JPG",
+      "author": "hkgalbert",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Zoological_and_Botanical_Gardens_Main_Gate.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hong_Kong_Zoological_and_Botanical_Gardens_Main_Gate.JPG/500px-Hong_Kong_Zoological_and_Botanical_Gardens_Main_Gate.JPG",
+      "sha256": "e6beab41c5179df0bad3e1fea4759dbfc3d939ea771f64ef279c40feba121e83"
+    },
+    "lkf": {
+      "title": "LKF Street View01.jpg",
+      "author": "Wiki.lkfa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:LKF_Street_View01.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/LKF_Street_View01.jpg/500px-LKF_Street_View01.jpg",
+      "sha256": "33883d56cbdd31243cec02995a9aca704450413995ec28eca061b8f21e6f1f70"
+    },
+    "ladies": {
+      "title": "Tung Choi Street 201705.JPG",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tung_Choi_Street_201705.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tung_Choi_Street_201705.JPG/500px-Tung_Choi_Street_201705.JPG",
+      "sha256": "f4833cb20c4a59adce8584bd8b265dcdaacf4c50174afacda69db1b4211e6f90"
+    },
+    "walledcity": {
+      "title": "Kowloon Walled City Park Overview 201807.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_Park_Overview_201807.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kowloon_Walled_City_Park_Overview_201807.jpg/500px-Kowloon_Walled_City_Park_Overview_201807.jpg",
+      "sha256": "bdcd861c04d0d1f039b38bc1f083d7c5e64cf7b818995ac7279678d9f1cd44d3"
+    },
+    "wheel": {
+      "title": "Hong Kong Observation Wheel Sept 2018.jpg",
+      "author": "Erc Chw",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Observation_Wheel_Sept_2018.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hong_Kong_Observation_Wheel_Sept_2018.jpg/500px-Hong_Kong_Observation_Wheel_Sept_2018.jpg",
+      "sha256": "7285894468b6e53887b5953ba39eb84820f753e3d9bd3a356211f05bb0806a31"
+    },
+    "disney": {
+      "title": "Hong Kong Disneyland Castle.jpg",
+      "author": "Ashwin Kumar",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Castle.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/500px-Hong_Kong_Disneyland_Castle.jpg",
+      "sha256": "bbbb2cc8bf20b00a83d5857ec7aa619999bc876a00fa6e297d96e9740e7a34d9"
+    },
+    "oceanpark": {
+      "title": "Ocean Park Hong Kong.jpg",
+      "author": "Exploringlife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ocean_Park_Hong_Kong.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ocean_Park_Hong_Kong.jpg/500px-Ocean_Park_Hong_Kong.jpg",
+      "sha256": "387781b0d00ae2ff34999777445fde6da5b6dfb9c4a86affa4121832b45b4388"
+    },
+    "cheungchau": {
+      "title": "Blick über Cheung Chau.JPG",
+      "author": "Man77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Cheung_Chau.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blick_%C3%BCber_Cheung_Chau.JPG/500px-Blick_%C3%BCber_Cheung_Chau.JPG",
+      "sha256": "5bd90ca5948eae30f95dd49b6ffeaaae07a83f4e19ef3261dc8f4f0c7140e4c0"
+    },
+    "saikung": {
+      "title": "Sai Kung Town Aerial View 201706.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sai_Kung_Town_Aerial_View_201706.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sai_Kung_Town_Aerial_View_201706.jpg/500px-Sai_Kung_Town_Aerial_View_201706.jpg",
+      "sha256": "c877129e4c982b9bbe3b15397cebc83b1f4a747ae27f771e4720761ad20fab12"
+    },
+    "escalator": {
+      "title": "Central-Mid-Levels Escalator and Walkway System 2017.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Central-Mid-Levels_Escalator_and_Walkway_System_2017.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Central-Mid-Levels_Escalator_and_Walkway_System_2017.jpg/500px-Central-Mid-Levels_Escalator_and_Walkway_System_2017.jpg",
+      "sha256": "bc1ad5852280064e176a07a53dc0ec63ed648180f511960ffb631d493d0bd075"
+    },
+    "soho": {
+      "title": "HK Central Soho night Elgin Street restaurant Nico's Spuntino Bar + Restaurant Apr-2013.JPG",
+      "author": "Rilsluioa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Central_Soho_night_Elgin_Street_restaurant_Nico%27s_Spuntino_Bar_%2B_Restaurant_Apr-2013.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/HK_Central_Soho_night_Elgin_Street_restaurant_Nico%27s_Spuntino_Bar_%2B_Restaurant_Apr-2013.JPG/500px-HK_Central_Soho_night_Elgin_Street_restaurant_Nico%27s_Spuntino_Bar_%2B_Restaurant_Apr-2013.JPG",
+      "sha256": "4f266df009525d5228051e7c581db6602609ba3ec1d16aec8770aef5f64976a9"
+    },
+    "graham": {
+      "title": "HK Graham Street 3.jpg",
+      "author": "No machine-readable author provided. TangHon~commonswiki assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Graham_Street_3.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/HK_Graham_Street_3.jpg/500px-HK_Graham_Street_3.jpg",
+      "sha256": "aeb7055eb546c756943cbca59b846184dffc1010e5c53e535c0a1426fa76dbad"
+    },
+    "catstreet": {
+      "title": "Upper Lascar Row.JPG",
+      "author": "Jmschws",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Upper_Lascar_Row.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Upper_Lascar_Row.JPG/500px-Upper_Lascar_Row.JPG",
+      "sha256": "b182eb9a350bb11e765afc58a73db99cff4fec81b2468e43913092d57f4e0176"
+    },
+    "westernmarket": {
+      "title": "Western Market Overview 201008.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Western_Market_Overview_201008.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Western_Market_Overview_201008.jpg/500px-Western_Market_Overview_201008.jpg",
+      "sha256": "3470abb6aae8ee76815736b29f276aa303ee243458aab40046b286d9208a4cfe"
+    },
+    "sunyatsen": {
+      "title": "Dr.SunYat-senMuseum.JPG",
+      "author": "文子言木",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dr.SunYat-senMuseum.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Dr.SunYat-senMuseum.JPG/500px-Dr.SunYat-senMuseum.JPG",
+      "sha256": "61d0fcd556b8079e7474e66eee35d70fd6e3672bff7ca3ea8c3683b7c0905827"
+    },
+    "pacificplace": {
+      "title": "HK Pacific Place 201207.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Pacific_Place_201207.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/HK_Pacific_Place_201207.jpg/500px-HK_Pacific_Place_201207.jpg",
+      "sha256": "5be4a336c8747ec1749b6506495312046d181893772e88076fef722efe5a994c"
+    },
+    "bluehouse": {
+      "title": "Blue House, Hong Kong.jpg",
+      "author": "Prosperity Horizons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Blue_House,_Hong_Kong.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Blue_House%2C_Hong_Kong.jpg/500px-Blue_House%2C_Hong_Kong.jpg",
+      "sha256": "21e24c73badfc6903d60bb5ad27740ebf8673208b102ae2bb0ca471ca7d459f7"
+    },
+    "leetung": {
+      "title": "Leetungst.jpg",
+      "author": "The original uploader was Rysher at Chinese Wikipedia .",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Leetungst.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Leetungst.jpg/500px-Leetungst.jpg",
+      "sha256": "eabaf05409670d1d6552efffc5589f9959e6680c3ec7b69bbb1db2628648346e"
+    },
+    "timessquare": {
+      "title": "Times Square, Hong Kong.jpg",
+      "author": "Exploringlife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Times_Square,_Hong_Kong.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Times_Square%2C_Hong_Kong.jpg/500px-Times_Square%2C_Hong_Kong.jpg",
+      "sha256": "f8e2853afa9ddcb38bdd14db7f61e36ade6fb9f1c901d7c5673282cca6d4c94d"
+    },
+    "tramride": {
+      "title": "Hong Kong Tramways in 2017.jpg",
+      "author": "Exploringlife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tramways_in_2017.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/500px-Hong_Kong_Tramways_in_2017.jpg",
+      "sha256": "1a7b2723d99d7892e20becabc656efe621fb1df70b7f3627586429d68be83d3e"
+    },
+    "kennedytown": {
+      "title": "Kennedy Town 3.jpg",
+      "author": "Minghong",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kennedy_Town_3.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kennedy_Town_3.jpg/500px-Kennedy_Town_3.jpg",
+      "sha256": "f69cb204ed4f5b202782f2844317d5a66fbcc13d2786bf685048d457e17ddbc9"
+    },
+    "lugard": {
+      "title": "Lugard road.jpg",
+      "author": "Ngchikit at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Lugard_road.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lugard_road.jpg/500px-Lugard_road.jpg",
+      "sha256": "799a50d8180d1741091c40202bc7904605cd3685a6636a5eadf6c573d68a720d"
+    },
+    "aberdeen": {
+      "title": "Aberdeen Harbour in 2016.jpg",
+      "author": "Ceeseven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aberdeen_Harbour_in_2016.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aberdeen_Harbour_in_2016.jpg/500px-Aberdeen_Harbour_in_2016.jpg",
+      "sha256": "0653ceab12084710924067ed9c9d3b50f15ce30d1fe4aa39cb8e3ea26e3eeb60"
+    },
+    "shekobeach": {
+      "title": "Playa de Shek o beach.jpg",
+      "author": "ProtoplasmaKid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Shek_o_beach.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Playa_de_Shek_o_beach.jpg/500px-Playa_de_Shek_o_beach.jpg",
+      "sha256": "1f737043c9b377a2e2ba12615576d3acd7dfcbfda29f848f091b2cd648458ef1"
+    },
+    "hkmoa": {
+      "title": "Hong Kong Museum of Art 201108.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Museum_of_Art_201108.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hong_Kong_Museum_of_Art_201108.jpg/500px-Hong_Kong_Museum_of_Art_201108.jpg",
+      "sha256": "0bd52be290c519badb251a4c0ee141a4548cbe7efdd11df3a378be2f953ae349"
+    },
+    "space": {
+      "title": "Hong Kong Space Museum.jpg",
+      "author": "Prosperity Horizons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Space_Museum.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hong_Kong_Space_Museum.jpg/500px-Hong_Kong_Space_Museum.jpg",
+      "sha256": "afa7f81bffe1a1e2730e1a7f68df22c2efa930ae5dd538c1a49a15091f9c0e45"
+    },
+    "clocktower": {
+      "title": "Torre del Reloj, Kowloon, Hong Kong, 2013-08-11, DD 02.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torre_del_Reloj,_Kowloon,_Hong_Kong,_2013-08-11,_DD_02.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Torre_del_Reloj%2C_Kowloon%2C_Hong_Kong%2C_2013-08-11%2C_DD_02.jpg/500px-Torre_del_Reloj%2C_Kowloon%2C_Hong_Kong%2C_2013-08-11%2C_DD_02.jpg",
+      "sha256": "7101215d157947a48de63a8710c66c472f010bc50aca4b507f5f7453b2a4912e"
+    },
+    "avenue": {
+      "title": "Avenue of Stars 201901.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_201901.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Avenue_of_Stars_201901.jpg/500px-Avenue_of_Stars_201901.jpg",
+      "sha256": "b67d8f6a4ac751e444fb84a21f1f9a84a6e5c8f9cc5ae5a6ab05553663212374"
+    },
+    "heritage1881": {
+      "title": "1881 Heritage Complex.jpg",
+      "author": "Nath87",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:1881_Heritage_Complex.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1881_Heritage_Complex.jpg/500px-1881_Heritage_Complex.jpg",
+      "sha256": "f74ce5a13e2a9c2329dde501e4170f98fd691f03c55eadc95cb072a1de03f43d"
+    },
+    "peninsula": {
+      "title": "The Peninsula Hong Kong (full view).jpg",
+      "author": "Exploringlife",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hong_Kong_(full_view).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Peninsula_Hong_Kong_%28full_view%29.jpg/500px-The_Peninsula_Hong_Kong_%28full_view%29.jpg",
+      "sha256": "b0f023752e6c5c59bc55c2992d18d5a16425c8f61186b5f0e869401ebdea8cae"
+    },
+    "kowloonpark": {
+      "title": "KowloonPark 20070525.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:KowloonPark_20070525.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/KowloonPark_20070525.jpg/500px-KowloonPark_20070525.jpg",
+      "sha256": "3c502252093c0fc6da49d676d0a0e47b98815e2fe5e011fbdaa4503e899c9b59"
+    },
+    "tinhauymt": {
+      "title": "HK YMT 油麻地 Yau Ma Tei 上海街 Shanghai Street near 甘肅街 Kansu Street 眾坊街 Public Square March 2020 SS2 02.jpg",
+      "author": "Daivewoi Huongs",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_YMT_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E4%B8%8A%E6%B5%B7%E8%A1%97_Shanghai_Street_near_%E7%94%98%E8%82%85%E8%A1%97_Kansu_Street_%E7%9C%BE%E5%9D%8A%E8%A1%97_Public_Square_March_2020_SS2_02.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/HK_YMT_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E4%B8%8A%E6%B5%B7%E8%A1%97_Shanghai_Street_near_%E7%94%98%E8%82%85%E8%A1%97_Kansu_Street_%E7%9C%BE%E5%9D%8A%E8%A1%97_Public_Square_March_2020_SS2_02.jpg/500px-HK_YMT_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E4%B8%8A%E6%B5%B7%E8%A1%97_Shanghai_Street_near_%E7%94%98%E8%82%85%E8%A1%97_Kansu_Street_%E7%9C%BE%E5%9D%8A%E8%A1%97_Public_Square_March_2020_SS2_02.jpg",
+      "sha256": "014af90c7296238c80939297b8ba4a2928927e65ca05d85af12202de7a9e0734"
+    },
+    "fruitmarket": {
+      "title": "Yau Ma Tei Wholesale Fruit Market 202005.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yau_Ma_Tei_Wholesale_Fruit_Market_202005.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Yau_Ma_Tei_Wholesale_Fruit_Market_202005.jpg/500px-Yau_Ma_Tei_Wholesale_Fruit_Market_202005.jpg",
+      "sha256": "b2137765a2fd8bc098ecdc5e513f283081561e1498d77828e682d59e8a9dbe86"
+    },
+    "sneakers": {
+      "title": "Fa Yuen Street 201405.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fa_Yuen_Street_201405.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Fa_Yuen_Street_201405.jpg/500px-Fa_Yuen_Street_201405.jpg",
+      "sha256": "20fb38f1e7b8921b53b833ae5dcf60ba61e542cb64e2c09e9b05296aef326ab3"
+    },
+    "birdgarden": {
+      "title": "Yuen Po Street Bird Garden Entrance 2012.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yuen_Po_Street_Bird_Garden_Entrance_2012.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yuen_Po_Street_Bird_Garden_Entrance_2012.jpg/500px-Yuen_Po_Street_Bird_Garden_Entrance_2012.jpg",
+      "sha256": "d2dc1786d927670cf8f917b771cdb3f5360c1b455fd468b9d76ecf4bc4735a56"
+    },
+    "apliu": {
+      "title": "Apliu Street 201506.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Apliu_Street_201506.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apliu_Street_201506.jpg/500px-Apliu_Street_201506.jpg",
+      "sha256": "7561f970767509f46d21b97463237c7354943e89e6d922167cec8e02ed16c6e0"
+    },
+    "meiho": {
+      "title": "Shek Kip Mei Estate 2013 part6.JPG",
+      "author": "Qwer132477",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shek_Kip_Mei_Estate_2013_part6.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Shek_Kip_Mei_Estate_2013_part6.JPG/500px-Shek_Kip_Mei_Estate_2013_part6.JPG",
+      "sha256": "489b3339de640d8ff1e2b9aac5eaba72cd662757cbb90ad304b47cdb77eacd95"
+    },
+    "kaitak": {
+      "title": "Kai Tak Cruise Terminal in June 2014.jpg",
+      "author": "Ceeseven",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kai_Tak_Cruise_Terminal_in_June_2014.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Kai_Tak_Cruise_Terminal_in_June_2014.jpg/500px-Kai_Tak_Cruise_Terminal_in_June_2014.jpg",
+      "sha256": "724ab52888f14bb48ad3dba460e0d1d68869ca44a1e5677b0d279e6ca3adc785"
+    },
+    "kowlooncity": {
+      "title": "Kowloon City 2008.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kowloon_City_2008.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kowloon_City_2008.jpg/500px-Kowloon_City_2008.jpg",
+      "sha256": "930edafd1b8e8c7e829cecdabd1f85bfaa3a69970c23d3d2fee76329f6439be9"
+    },
+    "xiqu": {
+      "title": "Xiqu Centre View 201812.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Xiqu_Centre_View_201812.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Xiqu_Centre_View_201812.jpg/500px-Xiqu_Centre_View_201812.jpg",
+      "sha256": "f5ccf06b0ec7b2ee5ad91fbfc3d2444332a2628193eddbac6ea19c4b76b6a0df"
+    },
+    "tenthousand": {
+      "title": "Pagoda view.jpg",
+      "author": "Mitchan14",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pagoda_view.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pagoda_view.jpg/500px-Pagoda_view.jpg",
+      "sha256": "7852551c7a141f3c4a64acc15f8a6b09a78f844a3ba3e143649389f26cc8cb41"
+    },
+    "heritagemuseum": {
+      "title": "Hong Kong Heritage Museum 201305.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Heritage_Museum_201305.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hong_Kong_Heritage_Museum_201305.jpg/500px-Hong_Kong_Heritage_Museum_201305.jpg",
+      "sha256": "aa4bfd19b5948d05ee0ffedd5a5a0846c2c5f2799b6aab542433705a842c2740"
+    },
+    "chekung": {
+      "title": "Che Kung Temple 201810.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Che_Kung_Temple_201810.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Che_Kung_Temple_201810.jpg/500px-Che_Kung_Temple_201810.jpg",
+      "sha256": "5bd9a0d079eac92890a71a060a33b2ddc00e835622808f39b53b2b4f7faeeea3"
+    },
+    "newtownplaza": {
+      "title": "New Town Plaza Phase 1 Aerial view 202011.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:New_Town_Plaza_Phase_1_Aerial_view_202011.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/New_Town_Plaza_Phase_1_Aerial_view_202011.jpg/500px-New_Town_Plaza_Phase_1_Aerial_view_202011.jpg",
+      "sha256": "3b80b2b787dc31d4f580c42ad340577a06b4b36cd16df60b9a742dfbc26789a8"
+    },
+    "wishingtrees": {
+      "title": "HK LamTsuenWishingtree 2008.JPG",
+      "author": "Chong Fat",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_LamTsuenWishingtree_2008.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/HK_LamTsuenWishingtree_2008.JPG/500px-HK_LamTsuenWishingtree_2008.JPG",
+      "sha256": "64987f3e7675b83282614a633fad81a0131bf85c62f8fa2c0e9cfcbdd1f21a5c"
+    },
+    "railwaymuseum": {
+      "title": "Hong Kong Railway Museum 2026.jpg",
+      "author": "Tombus20032000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Railway_Museum_2026.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hong_Kong_Railway_Museum_2026.jpg/500px-Hong_Kong_Railway_Museum_2026.jpg",
+      "sha256": "49ef3783c8b48d8def2ec7ad8689dee138fbb20caa269e31d3e754e3f2a462bf"
+    },
+    "wetland": {
+      "title": "Hong Kong Wetland Park overview1 201612.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Wetland_Park_overview1_201612.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hong_Kong_Wetland_Park_overview1_201612.jpg/500px-Hong_Kong_Wetland_Park_overview1_201612.jpg",
+      "sha256": "10075dc5c2d1a3b00b8208993a84a52fd947c7058f406fa55b633808de9cd745"
+    },
+    "pingshan": {
+      "title": "Ping Shan Tang Clan Gallery 12.JPG",
+      "author": "Quality of life HK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Tang_Clan_Gallery_12.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ping_Shan_Tang_Clan_Gallery_12.JPG/500px-Ping_Shan_Tang_Clan_Gallery_12.JPG",
+      "sha256": "8005af443e0a1972d0c62eef68d18105f83cd55d48dd70c82fddb2f92c5e5553"
+    },
+    "highisland": {
+      "title": "High Island Reservoir 3.jpg",
+      "author": "Minghong",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Island_Reservoir_3.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/High_Island_Reservoir_3.jpg/500px-High_Island_Reservoir_3.jpg",
+      "sha256": "60998035a7191656be089f02d7a635eae0ded576076308e2b89aaef1b1b3ae8e"
+    },
+    "sharpisland": {
+      "title": "Sharp Island and Pak Sha Chau.jpg",
+      "author": "Geographer at English Wikipedia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sharp_Island_and_Pak_Sha_Chau.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sharp_Island_and_Pak_Sha_Chau.jpg/500px-Sharp_Island_and_Pak_Sha_Chau.jpg",
+      "sha256": "9a4cd33f1be6b86614ec8c1f847d26a1ad61a4a5436aa5b5d5e5e8aa194a06f4"
+    },
+    "samtunguk": {
+      "title": "Sam Tung Uk Museum 202007.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sam_Tung_Uk_Museum_202007.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sam_Tung_Uk_Museum_202007.jpg/500px-Sam_Tung_Uk_Museum_202007.jpg",
+      "sha256": "a11d4269d3407cdd5b9f0bd1381e32803bbcb4cb25b713b61a2d27cc6d99c81c"
+    },
+    "pengchau": {
+      "title": "Above Peng Chau 2.jpg",
+      "author": "User:Geographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Above_Peng_Chau_2.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Above_Peng_Chau_2.jpg/500px-Above_Peng_Chau_2.jpg",
+      "sha256": "5a2863f5de286e91d3052c2d913ad7fc8b91a87112e094dfbbdab11978836aef"
+    },
+    "muiwo": {
+      "title": "Mui Wo 2021.jpg",
+      "author": "FuriiToo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mui_Wo_2021.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mui_Wo_2021.jpg/500px-Mui_Wo_2021.jpg",
+      "sha256": "0954f430cf76fb2d0d9a4de8ada4341006eb9283bc259f3d5598db4468120615"
+    },
+    "tungchungfort": {
+      "title": "Canons at Tung Chung Fort 03.jpg",
+      "author": "Kalatpadai",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Canons_at_Tung_Chung_Fort_03.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Canons_at_Tung_Chung_Fort_03.jpg/500px-Canons_at_Tung_Chung_Fort_03.jpg",
+      "sha256": "480d1f42b8d432efefb587320681b0a04142d444c5b9bbdea4047f72be628070"
+    },
+    "sokkwuwan": {
+      "title": "Sok Kwu Wan.jpg",
+      "author": "Photograph taken by en:User:VirtualSteve .",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Sok_Kwu_Wan.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sok_Kwu_Wan.jpg/500px-Sok_Kwu_Wan.jpg",
+      "sha256": "1e4dc72e51dea6164013c873f408739329cfe00ff96aa40b69770d0c6cb7005e"
+    },
+    "pottinger": {
+      "title": "Pottinger Street.JPG",
+      "author": "No machine-readable author provided. Terence assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Pottinger_Street.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pottinger_Street.JPG/500px-Pottinger_Street.JPG",
+      "sha256": "f6c31e5ca7838050be83fc18d4151ca7224c841ebecd908c854f9974156e4dd1"
+    },
+    "murrayhouse": {
+      "title": "Murray House Stanley Hong Kong.jpg",
+      "author": "Hankt",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Murray_House_Stanley_Hong_Kong.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Murray_House_Stanley_Hong_Kong.jpg/500px-Murray_House_Stanley_Hong_Kong.jpg",
+      "sha256": "a99477cc7dca2ade2bdf23a19fdff77c321aaf7f61ead4b76dacfaa20fec5537"
+    },
+    "chungking": {
+      "title": "13-08-08-hongkong-by-RalfR-084.jpg",
+      "author": "Ralf Roletschek",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:13-08-08-hongkong-by-RalfR-084.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/13-08-08-hongkong-by-RalfR-084.jpg/500px-13-08-08-hongkong-by-RalfR-084.jpg",
+      "sha256": "e06954f824a5bed499a99b33b3b1a1d9ee53c3dec13ae75007045b05e3119462"
+    },
+    "coastal": {
+      "title": "Hong Kong Museum of Coastal Defence.JPG",
+      "author": "Gp03dhk at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Museum_of_Coastal_Defence.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Hong_Kong_Museum_of_Coastal_Defence.JPG/500px-Hong_Kong_Museum_of_Coastal_Defence.JPG",
+      "sha256": "618b453cf6695b29902c9b09d04fd1a9945d3f31f26639b3126c4871e86c6677"
+    },
+    "harbour": {
+      "title": "Hong Kong Skyline viewed from Victoria Peak.jpg",
+      "author": "Haydn Hsin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_viewed_from_Victoria_Peak.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hong_Kong_Skyline_viewed_from_Victoria_Peak.jpg/960px-Hong_Kong_Skyline_viewed_from_Victoria_Peak.jpg",
+      "sha256": "47d2eed1bb7dc80f6701a01994d523e950455877adf1f49ffbb4d899c69b2077"
+    },
+    "venue_0": {
+      "title": "East Kowloon Cultural Centre 2025 08.jpg",
+      "author": "Tombus20032000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:East_Kowloon_Cultural_Centre_2025_08.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/East_Kowloon_Cultural_Centre_2025_08.jpg/500px-East_Kowloon_Cultural_Centre_2025_08.jpg",
+      "sha256": "512fd0f631f99603003bfb1b7bab85b416c9b355b1e71055b1393b205ac0ca20"
+    },
+    "venue_2": {
+      "title": "Hong Kong Central Library 2008.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Central_Library_2008.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hong_Kong_Central_Library_2008.jpg/500px-Hong_Kong_Central_Library_2008.jpg",
+      "sha256": "0479bbe5843e8f3067bcf15c5836335dd5593bf8810da3166505f0144df8a8b8"
+    },
+    "venue_3": {
+      "title": "Hong Kong City Hall 2017.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_City_Hall_2017.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hong_Kong_City_Hall_2017.jpg/500px-Hong_Kong_City_Hall_2017.jpg",
+      "sha256": "67b2ff69e4ede11c3f9fa5c5bf087aa05de9c89decafe46ae07ea33f88816e2a"
+    },
+    "venue_4": {
+      "title": "Hong Kong Coliseum 2022 05 part1.jpg",
+      "author": "Qwer132477",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Coliseum_2022_05_part1.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hong_Kong_Coliseum_2022_05_part1.jpg/500px-Hong_Kong_Coliseum_2022_05_part1.jpg",
+      "sha256": "712b60656182aa87c738d86af296f8f6fd6c507c7a4523e1caab7796de23639f"
+    },
+    "venue_5": {
+      "title": "Hong Kong Cultural Centre 201408.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Cultural_Centre_201408.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Hong_Kong_Cultural_Centre_201408.jpg/500px-Hong_Kong_Cultural_Centre_201408.jpg",
+      "sha256": "6b701b1e47d27d63f4973e79008a2e93704cbd4ec6ac22f01cea2e9d90178d6c"
+    },
+    "venue_9": {
+      "title": "Hong Kong Velodrome front.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Velodrome_front.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hong_Kong_Velodrome_front.jpg/500px-Hong_Kong_Velodrome_front.jpg",
+      "sha256": "c2fb32dd00d610d452b25578fe3e19ed1f4adc644ce2e79cca547009be19ecde"
+    },
+    "venue_11": {
+      "title": "Ko Shan Theatre New Wing (sky-blue version).JPG",
+      "author": "Exploringlife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ko_Shan_Theatre_New_Wing_(sky-blue_version).JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ko_Shan_Theatre_New_Wing_%28sky-blue_version%29.JPG/500px-Ko_Shan_Theatre_New_Wing_%28sky-blue_version%29.JPG",
+      "sha256": "789fc0a40a83bad80ce06f1393d2a93bf10282ca80c9d25976c2827d9b1ceddd"
+    },
+    "venue_15": {
+      "title": "HK SaiWanHoCivicCentre.JPG",
+      "author": "Chong Fat",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_SaiWanHoCivicCentre.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/HK_SaiWanHoCivicCentre.JPG/500px-HK_SaiWanHoCivicCentre.JPG",
+      "sha256": "bcaa005926cc4b9b5b04db8dab52b71d2e309615c02a87ac7314e9f90d2b4360"
+    },
+    "venue_16": {
+      "title": "Shatin Town Hall 201307.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shatin_Town_Hall_201307.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Shatin_Town_Hall_201307.jpg/500px-Shatin_Town_Hall_201307.jpg",
+      "sha256": "dbee354382716c2d7931b3162434bab3a1d4884b2facf909196d3e5b085bd6f2"
+    },
+    "venue_17": {
+      "title": "Sheung Wan Municipal Services Building.jpg",
+      "author": "Prosperity Horizons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheung_Wan_Municipal_Services_Building.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sheung_Wan_Municipal_Services_Building.jpg/500px-Sheung_Wan_Municipal_Services_Building.jpg",
+      "sha256": "7489c3bce50865d18282437f0e4e8bf9e928c4070506c1ddcfd64aebfd2269ee"
+    },
+    "venue_21": {
+      "title": "HK Tsuen Wan Town Hall View1.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Tsuen_Wan_Town_Hall_View1.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/HK_Tsuen_Wan_Town_Hall_View1.jpg/500px-HK_Tsuen_Wan_Town_Hall_View1.jpg",
+      "sha256": "a08e6de3c5c10cf367690bf11425b4ce8582813c9501466ab96ac51cb84c65ac"
+    },
+    "venue_23": {
+      "title": "HK YaumatiTheatre 2012.JPG",
+      "author": "Chong Fat",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_YaumatiTheatre_2012.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/HK_YaumatiTheatre_2012.JPG/500px-HK_YaumatiTheatre_2012.JPG",
+      "sha256": "fb9c3e0c924659c4b15c50667b4bc28f800191c54f0cb76820b3a1cc1b8f02ff"
+    },
+    "citygate": {
+      "title": "Citygate Outlet 201603.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Citygate_Outlet_201603.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Citygate_Outlet_201603.jpg/500px-Citygate_Outlet_201603.jpg",
+      "sha256": "81208c6107a4d23ce2a95aff7a9a42af3e0254c4883eef2c5b561c3a1d5382d5"
+    },
+    "sky100": {
+      "title": "International Commerce Centre Sky 100 View1.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_Sky_100_View1.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/International_Commerce_Centre_Sky_100_View1.jpg/500px-International_Commerce_Centre_Sky_100_View1.jpg",
+      "sha256": "d43c1c0c401ce0c9e4d29c1735eac5dd2827499611249fad24ad189d14719748"
+    },
+    "teaware": {
+      "title": "HK Museum of Tea Ware 2012.JPG",
+      "author": "Tksteven",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Museum_of_Tea_Ware_2012.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/HK_Museum_of_Tea_Ware_2012.JPG/500px-HK_Museum_of_Tea_Ware_2012.JPG",
+      "sha256": "92177f1fcbe43a3d3d265f6924032b468e61947a6098e918668e54f2fe752d76"
+    },
+    "taihang": {
+      "title": "No. 30-31 Sun Chun Street in July 2026.jpg",
+      "author": "姒姓賢寧",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:No._30-31_Sun_Chun_Street_in_July_2026.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/No._30-31_Sun_Chun_Street_in_July_2026.jpg/500px-No._30-31_Sun_Chun_Street_in_July_2026.jpg",
+      "sha256": "953ec7179c2c05c9cf2694d0d660156b5a75d04b24916214d77c8bd30e8713c0"
+    },
+    "chunyeung": {
+      "title": "Chun Yeung Street. Aug. 2015.JPG",
+      "author": "Sakaori ( talk )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chun_Yeung_Street._Aug._2015.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Chun_Yeung_Street._Aug._2015.JPG/500px-Chun_Yeung_Street._Aug._2015.JPG",
+      "sha256": "25da0b5f3a01da1c808a3aa5d7125820d66aaf0b6841cde74a640299f0550839"
+    },
+    "jade": {
+      "title": "Yau Ma Tei Jade Hawker Bazaar 202011.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yau_Ma_Tei_Jade_Hawker_Bazaar_202011.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Yau_Ma_Tei_Jade_Hawker_Bazaar_202011.jpg/500px-Yau_Ma_Tei_Jade_Hawker_Bazaar_202011.jpg",
+      "sha256": "87c5d4bffc49dafb07dd6a69542d1a330dab81cb3d57c09d65ade630904dbdca"
+    },
+    "goldfish": {
+      "title": "Mk goldfishstreet.jpg",
+      "author": "Chong Fat at Chinese Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Mk_goldfishstreet.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mk_goldfishstreet.jpg/500px-Mk_goldfishstreet.jpg",
+      "sha256": "7159d1a29a66a9023c24de7ec0fed020e1eb9ace3bcbc77c5e77f8d1d818c363"
+    },
+    "flowermarket": {
+      "title": "Flower Market Road 201504.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flower_Market_Road_201504.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flower_Market_Road_201504.jpg/500px-Flower_Market_Road_201504.jpg",
+      "sha256": "c8a3754c7838d1fe180e3974bc968e7ec92e9a82c8bd02bef4570a8204162a83"
+    },
+    "langham": {
+      "title": "HK Mongkok night Mong Kok Complex Floors n Cooked Food Market a.jpg",
+      "author": "Charmzo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Mongkok_night_Mong_Kok_Complex_Floors_n_Cooked_Food_Market_a.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/HK_Mongkok_night_Mong_Kok_Complex_Floors_n_Cooked_Food_Market_a.jpg/500px-HK_Mongkok_night_Mong_Kok_Complex_Floors_n_Cooked_Food_Market_a.jpg",
+      "sha256": "4e7db83f087f4b2f4e46275d1a2d923b794de1408af8df65dd8959a9bf6a495d"
+    },
+    "leiyuemun": {
+      "title": "2022年5月-航拍鯉魚門海峽.jpg",
+      "author": "建園春秋",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2022%E5%B9%B45%E6%9C%88-%E8%88%AA%E6%8B%8D%E9%AF%89%E9%AD%9A%E9%96%80%E6%B5%B7%E5%B3%BD.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2022%E5%B9%B45%E6%9C%88-%E8%88%AA%E6%8B%8D%E9%AF%89%E9%AD%9A%E9%96%80%E6%B5%B7%E5%B3%BD.jpg/500px-2022%E5%B9%B45%E6%9C%88-%E8%88%AA%E6%8B%8D%E9%AF%89%E9%AD%9A%E9%96%80%E6%B5%B7%E5%B3%BD.jpg",
+      "sha256": "41b0f47adaf2740e6c185d9580eae0de8a4e07e3675f39bc9fa0bb800b77338b"
+    },
+    "lionrock": {
+      "title": "Lion Rock's Head at Sunset.jpg",
+      "author": "Nhk9",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lion_Rock%27s_Head_at_Sunset.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lion_Rock%27s_Head_at_Sunset.jpg/500px-Lion_Rock%27s_Head_at_Sunset.jpg",
+      "sha256": "9884e362aa194b37c1fe1ac40fc018fccfb99fb3bc9ea59ca6d078d4f046e331"
+    },
+    "taimoshan": {
+      "title": "Tai Mo Shan 4.jpg",
+      "author": "Minghong",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tai_Mo_Shan_4.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tai_Mo_Shan_4.jpg/500px-Tai_Mo_Shan_4.jpg",
+      "sha256": "d864f0512b10aad6cb4cf0ee25dcfea556c542d256b59645cd04463bd4768f05"
+    },
+    "tsingma": {
+      "title": "Tsing Ma Bridge 2008.jpg",
+      "author": "[2]",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tsing_Ma_Bridge_2008.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tsing_Ma_Bridge_2008.jpg/500px-Tsing_Ma_Bridge_2008.jpg",
+      "sha256": "d99a3e7c52d8c979c1cd9450882c46e37b10989a33ee2af4425d4b5619da200b"
+    },
+    "cheungsha": {
+      "title": "HK Lantau Island Cheung Sha.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Lantau_Island_Cheung_Sha.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HK_Lantau_Island_Cheung_Sha.jpg/500px-HK_Lantau_Island_Cheung_Sha.jpg",
+      "sha256": "3b8f0a82769a3885ffddb80b8074887fd906298ddaa1dd1f021d37a334a2c414"
+    },
+    "wisdompath": {
+      "title": "Wisdom path 2017 1.jpg",
+      "author": "WMwiki",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wisdom_path_2017_1.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wisdom_path_2017_1.jpg/500px-Wisdom_path_2017_1.jpg",
+      "sha256": "8e9bd7b53088a1bc383b3dbe1a34421886778b39a938cfc4a9269aeeb8703c13"
+    },
+    "tsimshatsuieast": {
+      "title": "Tsim Sha Tsui Promenade 201508.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_201508.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsim_Sha_Tsui_Promenade_201508.jpg/500px-Tsim_Sha_Tsui_Promenade_201508.jpg",
+      "sha256": "3444ec368f947526b5a96873a6888ac2b246a800cef4b875966d8a19d8dc6119"
+    },
+    "venue_6": {
+      "title": "Hong Kong Film Archive GF Lobby 201604.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Film_Archive_GF_Lobby_201604.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Hong_Kong_Film_Archive_GF_Lobby_201604.jpg/500px-Hong_Kong_Film_Archive_GF_Lobby_201604.jpg",
+      "sha256": "2941b1b14f75f980ff9f6aa56e1288d110960298576f170cdb4fcb90ba9b70ec"
+    },
+    "venue_10": {
+      "title": "K11 Art House 2019.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:K11_Art_House_2019.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/K11_Art_House_2019.jpg/500px-K11_Art_House_2019.jpg",
+      "sha256": "0c19eebeabb56a7f59bf527d0df675386d16652544fcacaf0bc38f35cee341bf"
+    },
+    "venue_12": {
+      "title": "Ngau Chi Wan Civic Centre.jpg",
+      "author": "AromaticWaffle",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ngau_Chi_Wan_Civic_Centre.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ngau_Chi_Wan_Civic_Centre.jpg/500px-Ngau_Chi_Wan_Civic_Centre.jpg",
+      "sha256": "2270300f93b39c03668852bf641dec86266724fd0b540dc75ee0e90fa46a0956"
+    },
+    "venue_13": {
+      "title": "North District Town Hall 2026.jpg",
+      "author": "Tombus20032000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:North_District_Town_Hall_2026.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/North_District_Town_Hall_2026.jpg/500px-North_District_Town_Hall_2026.jpg",
+      "sha256": "fb1c744a899f32a58f795d567d2778c8e830ef5f991a7f8bf703da9c9f863c97"
+    },
+    "venue_14": {
+      "title": "Hong Kong Queen Elizabeth Stadium 2011 01 23.JPG",
+      "author": "Will629",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Queen_Elizabeth_Stadium_2011_01_23.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hong_Kong_Queen_Elizabeth_Stadium_2011_01_23.JPG/500px-Hong_Kong_Queen_Elizabeth_Stadium_2011_01_23.JPG",
+      "sha256": "b754dd205b04de4cb9c2647e439aa2ba089584053d4824661799f2f36bcd1d83"
+    },
+    "venue_19": {
+      "title": "Tai Po Civic Centre exterior.jpg",
+      "author": "Owennson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tai_Po_Civic_Centre_exterior.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tai_Po_Civic_Centre_exterior.jpg/500px-Tai_Po_Civic_Centre_exterior.jpg",
+      "sha256": "ddb11887ab400fc07bfe6efa9f87c9405711a323cb99898e1f07fe6bb01cac92"
+    },
+    "venue_20": {
+      "title": "Tiu Keng Leng Sports Centre 201608.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiu_Keng_Leng_Sports_Centre_201608.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tiu_Keng_Leng_Sports_Centre_201608.jpg/500px-Tiu_Keng_Leng_Sports_Centre_201608.jpg",
+      "sha256": "f728c590afa19388335d1567b817cbef085a4e2b9132c48e0700a0bf531c9d7e"
+    },
+    "venue_22": {
+      "title": "Tuen Mun Town Hall 2025.jpg",
+      "author": "Tombus20032000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tuen_Mun_Town_Hall_2025.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tuen_Mun_Town_Hall_2025.jpg/500px-Tuen_Mun_Town_Hall_2025.jpg",
+      "sha256": "9c41235eec22513a872edb215b917a5f704347cb1341f35976a2d8f8533509d9"
+    },
+    "venue_24": {
+      "title": "Yuen Long Theatre 2025.jpg",
+      "author": "Tombus20032000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yuen_Long_Theatre_2025.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Yuen_Long_Theatre_2025.jpg/500px-Yuen_Long_Theatre_2025.jpg",
+      "sha256": "68219fd3f19137b642f2490a097498d353cc629ad40626165f593b34b81dcd17"
+    },
+    "deswoeux": {
+      "title": "HK Sai Ying Pun Des Voeux Road West Seafood Shops 2a.jpg",
+      "author": "Queens18F",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Sai_Ying_Pun_Des_Voeux_Road_West_Seafood_Shops_2a.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/HK_Sai_Ying_Pun_Des_Voeux_Road_West_Seafood_Shops_2a.jpg/500px-HK_Sai_Ying_Pun_Des_Voeux_Road_West_Seafood_Shops_2a.jpg",
+      "sha256": "d536b429392d0269e786b3275cca071ac5bcf9534251d5ff47a8623837ab744b"
+    },
+    "artpark": {
+      "title": "WKCD Art Park Waterfront 201904.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:WKCD_Art_Park_Waterfront_201904.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/WKCD_Art_Park_Waterfront_201904.jpg/500px-WKCD_Art_Park_Waterfront_201904.jpg",
+      "sha256": "23dac8f71e38ac59ab4e3e2d244867f0dc4a793c62a656f4d7b7fdd56833082f"
+    },
+    "victoriapark": {
+      "title": "Victoria Park Overview 201810.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Victoria_Park_Overview_201810.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Victoria_Park_Overview_201810.jpg/500px-Victoria_Park_Overview_201810.jpg",
+      "sha256": "51975cf0647ca08886403c353b162716f47a7cc2fbfeea60ab14cbc3600ba5cf"
+    },
+    "elements": {
+      "title": "HK ElementsEnterance 20071001.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_ElementsEnterance_20071001.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/HK_ElementsEnterance_20071001.jpg/500px-HK_ElementsEnterance_20071001.jpg",
+      "sha256": "0f1f964729c8ba2ef646ee57a14ad6a5e2fb5687700270f6270d3242b5d35026"
+    },
+    "bauhinia": {
+      "title": "Golden Bauhinia Square 05-05-2021.jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_Bauhinia_Square_05-05-2021.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Golden_Bauhinia_Square_05-05-2021.jpg/500px-Golden_Bauhinia_Square_05-05-2021.jpg",
+      "sha256": "5d037db29875b25591beb59ddbb1e070462ab879d1c7736a4a6efedb7da61932"
+    },
+    "mongkokmarket": {
+      "title": "HK Mong Kok Bute Street evening snack bar shop yellow pricelist signs Sept-2012.JPG",
+      "author": "Kamscharmog",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_Bute_Street_evening_snack_bar_shop_yellow_pricelist_signs_Sept-2012.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/HK_Mong_Kok_Bute_Street_evening_snack_bar_shop_yellow_pricelist_signs_Sept-2012.JPG/500px-HK_Mong_Kok_Bute_Street_evening_snack_bar_shop_yellow_pricelist_signs_Sept-2012.JPG",
+      "sha256": "4be6eec2dc4324ba79f06428c74e720ed79dbf182d13d4074767ff7ce1a3037d"
+    }
+  }
+}

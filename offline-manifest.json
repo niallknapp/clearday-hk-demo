@@ -1,7 +1,19 @@
 {
-  "version": "c5128e7587f25752",
+  "version": "e76e67b66f494712",
   "cachePrefix": "clearday-pages-9c0e74cb4ad1-",
-  "bytes": 66855596,
-  "fileCount": 80,
+  "bytes": 58399698,
+  "fileCount": 199,
+  "excludedBuildFiles": [
+    "canvaskit/canvaskit.js.symbols",
+    "canvaskit/chromium/canvaskit.js.symbols",
+    "canvaskit/skwasm.js",
+    "canvaskit/skwasm.js.symbols",
+    "canvaskit/skwasm.wasm",
+    "canvaskit/skwasm_heavy.js",
+    "canvaskit/skwasm_heavy.js.symbols",
+    "canvaskit/skwasm_heavy.wasm",
+    "canvaskit/webparagraph/canvaskit.js.symbols",
+    "canvaskit/wimp.js.symbols"
+  ],
   "scope": "Own app shell and bundled data assets, including attributed TD road-centerline display geometry. No API snapshots, public tiles or routing graph."
 }
